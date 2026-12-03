@@ -1,0 +1,16 @@
+{
+  "name": "buscador-productos",
+  "version": "1.0.0",
+  "description": "CP2 Desarrollo Web - Buscador de productos (frontend + backend + SQLite)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

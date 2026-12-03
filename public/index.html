@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TecnoShop - Buscador de productos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="barra">
+    <div class="logo">Tecno<span>Shop</span></div>
+    <!-- Formulario: elemento con el que interactúa el usuario -->
+    <form id="formBusqueda" class="buscador" autocomplete="off">
+      <input id="txtBusqueda" type="search" placeholder="¿Qué producto buscas? Ej.: laptop, mouse, monitor" aria-label="Buscar producto">
+      <button id="btnBuscar" type="submit">Buscar</button>
+    </form>
+  </header>
+
+  <main>
+    <p id="estado" class="estado">Escribe el nombre o la categoría de un producto y presiona <b>Buscar</b>.</p>
+    <!-- Contenedor donde el frontend dibuja los resultados -->
+    <section id="resultados" class="grilla"></section>
+  </main>
+
+  <footer>CP2 · Desarrollo Web · Demo académica (datos ficticios)</footer>
+  <script src="app.js"></script>
+</body>
+</html>
